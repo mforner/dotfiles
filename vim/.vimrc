@@ -6,7 +6,6 @@ call plug#begin()
 
 Plug 'itchyny/lightline.vim'
 Plug 'junegunn/vim-easy-align'
-Plug 'jyelloz/vim-dts-indent'
 Plug 'mileszs/ack.vim'
 Plug 'rhysd/vim-clang-format'
 Plug 'tell-k/vim-autopep8'
@@ -22,7 +21,6 @@ Plug 'tpope/vim-surround'
 Plug 'tpope/vim-unimpaired'
 Plug 'tpope/vim-vinegar'
 Plug 'vim-syntastic/syntastic'
-Plug 'yuezk/vim-js'
 Plug 'NLKNguyen/papercolor-theme'
 
 call plug#end()
